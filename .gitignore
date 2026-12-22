@@ -1,14 +1,18 @@
-kernel_panic_26/PLAN.md
-kernel_panic_26/slides/
-kernel_panic_26/*.pptx
-pytorch_conf_na_26/PLAN.md
-pytorch_conf_na_26/slides/
-pytorch_conf_na_26/slides_hf_test/
-pytorch_madrid_26/PLAN.md
-pytorch_madrid_26/slides/
-intro_to_hf_oct_26/OUTLINE.md
-intro_to_hf_oct_26/deck.html
+# Deck sources, plans and working files stay local: only the PDFs are published.
+*/slides/
+*/slides_hf_test/
+*/PLAN.md
+*/OUTLINE.md
+*/deck.html
+*/reference_deck.html
+*/slides_nuevas.html
+*/recording/
+*/clips/
+*/scripts/
 intro_to_hf_oct_26/assets/
-intro_to_hf_oct_26/slides/
-pytorch_day_japan_26/slides/
-pytorch_day_japan_26/OUTLINE.md
+kernel_panic_26/*.pptx
+
+# Personal notes and tooling
+BIO.md
+.claude/
+.DS_Store
