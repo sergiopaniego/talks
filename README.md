@@ -2,7 +2,7 @@
 
 | Name | Date | Place | Files | Video | Slides |
 |-----------|-----------|-----------|-----------|-----------|-----------|
-| Where Do RL Environments Come From? Turning Real Data into Tasks, Rewards and Training | 10/12/2026 | 🇯🇵 PyTorch Day Japan, Tokyo | [PDF](./pytorch_day_japan_26) |  | [HF Space](https://huggingface.co/spaces/FineEnvs/pytorch-day-japan-2026-slides) |
+| Where Do RL Environments Come From? Turning Real Data into Tasks, Rewards and Training | 10/12/2026 | 🇯🇵 PyTorch Day Japan, Tokyo | [PDF](./pytorch_day_japan_26) | [YouTube](https://youtu.be/Z1DgD8g_Gz0) | [HF Space](https://huggingface.co/spaces/FineEnvs/pytorch-day-japan-2026-slides) |
 | Building AI in the open (ML Engineer at Hugging Face + training models) | 28/10/2026 | 🇪🇸 Universidad Carlos III, Leganés | [PDF](./intro_to_hf_oct_26) |  | [HF Space](https://huggingface.co/spaces/sergiopaniego/building-ai-in-the-open-slides) |
 | Train the agent, not just the model | 21/10/2026 | 🇺🇸 PyTorch Conference North America, San Jose | [PDF](./pytorch_conf_na_26) |  | [HF Space](https://huggingface.co/spaces/sergiopaniego/train-the-agent-slides) |
 | Train the agent, not just the model | 14/10/2026 | 🇪🇸 PyTorch Madrid, Madrid | [PDF](./pytorch_madrid_26) |  | [HF Space](https://huggingface.co/spaces/sergiopaniego/train-the-agent-slides-pytorch-madrid) |
