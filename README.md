@@ -2,7 +2,7 @@
 
 Slides and recordings from my talks. I'm a Machine Learning Engineer at [Hugging Face](https://huggingface.co), working on post-training with [TRL](https://github.com/huggingface/trl) and [OpenEnv](https://github.com/openenv/OpenEnv).
 
-[Hugging Face](https://huggingface.co/sergiopaniego) | [X](https://x.com/sergiopaniego) | [LinkedIn](https://www.linkedin.com/in/sergio-paniego-blanco/) | [Website](https://sergiopaniego.github.io/)
+[Hugging Face](https://huggingface.co/sergiopaniego) | [X](https://x.com/sergiopaniego) | [LinkedIn](https://www.linkedin.com/in/sergio-paniego-blanco/) | [Website](https://sergiopaniego.com/)
 
 Want me to speak at your event? Reach out on any of the links above.
 
